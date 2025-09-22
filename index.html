@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny cafe</title>
+    <link rel="stylesheet" href="sunny cafe.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <center id="header">
+                <h1><strong>Sunny Cafe &#9749</strong></h1>
+                <nav class="nav1">
+                    <a href="#Menu"> Menu </a>
+                    <a href="#Order"> Order </a>
+                    <a href="#Prices"> Prices </a>
+                    <a href="#Video"> Video </a>
+                </nav>
+            </center>
+        </div>
+    </header>
+
+
+    <center>
+        <h1 class="nav">Come here with no fear</h1>
+        <h2 class="nav">Sweet Taste, No Time to Waste!!</h2>
+    </center>
+    <section id="Menu">
+        <center>
+            <img src="coff1.png" alt="loading" style="width:200px;height:200px;" class="img">
+            <img src="coff2.png" alt="loading" style="width:200px;height:200px;" class="img">
+            <img src="coff3.png" alt="loading" style="width:200px;height:200px;" class="img">
+            <img src="coff4.png" alt="loading" style="width:200px;height:200px;" class="img">
+            <img src="coff 5.png" alt="loading" style="width:200px;height:200px;" class="img">
+        </center>
+
+    </section>
+    <center id="Prices">
+        <h1>Price List</h1>
+    </center>
+    <form>
+        <div>
+            <table border="2px" align="center" class="table">
+                <tr id="top">
+                    <th>Item</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Cappuccino</td>
+                    <td>$54</td>
+                </tr>
+                <tr>
+                    <td>Latte</td>
+                    <td>$4.5</td>
+                </tr>
+                <tr>
+                    <td>Chocolate</td>
+                    <td>$5</td>
+                </tr>
+                <tr>
+                    <td>Herbal Tea</td>
+                    <td>$3.4</td>
+                </tr>
+                <tr>
+                    <td>Club sandwitch</td>
+                    <td>$6</td>
+                </tr>
+                <tr>
+                    <td>Blueberry Muffin</td>
+                    <td>$2.5</td>
+                </tr>
+
+            </table>
+        </div>
+    </form>
+    <center id="Order">
+        <h1>Place your order</h1>
+    </center>
+    <center>
+        <form>
+            <div>
+                <fieldset class="fieldset">
+                    <legend>
+                        Personal info
+                    </legend>
+                    <label>Name:</label><br>
+                    <input type="text" name="Name" placeholder="Enter your name"><br>
+                    <label>Gmail:</label><br>
+                    <input type="email" name="Gmail" placeholder="Enter your gmail"><br>
+
+                </fieldset>
+
+                <fieldset class="field">
+                    <legend>
+                        Order details
+                    </legend>
+
+                    <label>Choose Drink</label><br>
+                    <input type="radio" name="Drink" value="Coffee"> coffee
+                    <input type="radio" name="Drink" value="Tea"> Tea<br>
+                    <label>Add-ons</label><br>
+
+                    <input type="checkbox" name="add-ons" value="Sugar"> Sugar
+                    <input type="checkbox" name="add-ons" value="Milk"> Cream<br>
+                    <label>Pickup Time</label><br>
+                    <input type="time" name="Pickup Time"><br>
+                    <label>Delevery Option</label><br>
+                    <input type="dropdown" name="Delevery Option" list="Options"><br>
+                    <datalist id="Options">
+
+                        <option value="Dine-in">
+                        <option value="Takeaway">
+                        <option value="Home Delevery">
+
+                    </datalist><br>
+                    <label>Notes</label><br>
+                    <textarea name="Message" rows="5" cols="30" placeholder="Enter your message"></textarea><br>
+                    <button class="op" type="submit">Submit Order</button>
+                </fieldset>
+            </div>
+        </form>
+    </center>
+    
+        <div class="video" style="text-align: center; margin-bottom: 100px;">
+  
+        <h1>The Journey of Coffee</h1>
+
+      
+            <iframe id="Video" width="560" height="315" src="https://www.youtube.com/embed/VLMWq5nfvlk?si=rG1gtYJuU28Q7bPj"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+ 
+   
+    </div>
+    
+
+
+    <footer>
+       
+           <p style="background-color: rgb(131, 164, 167); text-align: center;padding-bottom: 10px;padding-top: 10px;"> &copy; 2024 Sunny Cafe, All rights reserved.</p>
+
+     
+    </footer> 
+</body>
+
+
+</html>
